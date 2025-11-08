@@ -1,0 +1,5 @@
+{
+  "name": "Inventario de Instrumentos Programación",
+  "description": "A web application to manage and track the lending of tools and equipment to teachers from an inventory list, with an AI-powered search.",
+  "requestFramePermissions": []
+}
